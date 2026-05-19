@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "remotion",
+      "source": "remotion-dev/skill",
+      "path": ".claude/skills/remotion",
+      "skillFile": "SKILL.md",
+      "scope": "project"
+    }
+  ]
+}
